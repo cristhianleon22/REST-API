@@ -2,9 +2,11 @@
   "name": "rest-api",
   "version": "1.0.0",
   "description": "API LOG",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js",
+    "dev": "nodemon app.js"
   },
   "repository": {
     "type": "git",
@@ -18,6 +20,9 @@
   "homepage": "https://github.com/cristhianleon22/REST-API#readme",
   "dependencies": {
     "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.14"
   }
 }
